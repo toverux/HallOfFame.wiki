@@ -10,7 +10,7 @@ If you’re stuck in the situation where you can’t access the mod options beca
 Open the file `%localappdata%low\Colossal Order\Cities Skylines II\ModsSettings\HallOfFame\HallOfFame.coc` in a text editor (like Windows' notepad).<br>
 Create it if it does not exist.
 
-Add this line (without the plus sign):
+Add this line in green (without the plus sign):
 
 ```diff
 HallOfFame
