@@ -4,7 +4,7 @@ This is not due to the mod itself, but rather the pressure put on the game's UI 
 
 Those are confirmed bugs of Coherent Gameface — although progress have been made since the game's release, there are still issues on some machines, while most users are not affected at all.
 
-If you have this issue, you can mitigate it by disabling the Main menu integration in the mod settings but still load it on-demand by pressing the <kbd>H</kbd> key while on the main menu, when the game is in a more stable state.
+If you have this issue, you can mitigate it by **disabling the Main menu integration in the mod settings** (alleviating the pressure on startup) but still load it on-demand by pressing the <kbd>H</kbd> key while on the main menu, when the game is in a more stable state.
 
 If you’re stuck in the situation where you can’t access the mod options because the game crashes, you can set this option manually in the mod's settings file:
 
